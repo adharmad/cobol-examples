@@ -1,0 +1,16 @@
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. TEST-NUM-SER.
+
+       DATA DIVISION.
+       WORKING-STORAGE SECTION.
+
+       01 NUM1 PIC 9(10).
+       01  STR PIC X(10) REDEFINES NUM1.
+
+       PROCEDURE DIVISION.
+
+       MOVE 99999 to NUM1.
+           DISPLAY ":"STR":".
+           DISPLAY ":"NUM1":".
+
+       STOP RUN.
