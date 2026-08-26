@@ -1,0 +1,20 @@
+      * Test COMP-4
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. TEST-COMP4.
+
+       DATA DIVISION.
+       WORKING-STORAGE SECTION.
+
+       01  NUM1 PIC 9(4) VALUE 1.
+       01  NUM2 PIC 9(4) VALUE 2.
+       01  NUM3 PIC 9(4) VALUE 3.
+       01  NUM4 PIC 9(4) VALUE 4.
+       01  NUM5 PIC 9(4) VALUE 5.
+
+       PROCEDURE DIVISION.
+
+           DISPLAY NUM1 " " NUM2 " " NUM3 " " NUM4 " " NUM5.
+           ADD NUM1 TO NUM2 NUM3 NUM4 NUM5.
+           DISPLAY NUM1 " " NUM2 " " NUM3 " " NUM4 " " NUM5.
+
+       STOP RUN.
